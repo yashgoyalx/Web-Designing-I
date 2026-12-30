@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Basketly: online store prototype</title>
+    <meta name="claude:search"
+        content="A clickable online shopping prototype built with only HTML and CSS. Browse products, open product pages, add items to a cart and see the total. It resembles a large marketplace store and works as a portfolio project.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <input type="checkbox" id="c1" style="--p:1499" aria-label="Headphones in cart">
+    <input type="checkbox" id="c2" style="--p:2299" aria-label="Watch in cart">
+    <input type="checkbox" id="c3" style="--p:899" aria-label="Backpack in cart">
+    <input type="checkbox" id="c4" style="--p:499" aria-label="Book in cart">
+    <header><a href="#home"><b>Basketly</b></a><a href="#cart">Cart <span id="count"></span></a></header>
+    <main>
+        <section class="view" id="p1">
+            <div class="item">
+                <div class="pic">🎧</div>
+                <h2>Wireless headphones</h2>
+                <p>30-hour battery, soft ear cushions and a built-in mic.</p>
+                <div class="price">₹1499</div><label class="a1" for="c1">Add to cart</label><a href="#home">Back to
+                    shop</a>
+            </div>
+        </section>
+        <section class="view" id="p2">
+            <div class="item">
+                <div class="pic">⌚</div>
+                <h2>Fitness watch</h2>
+                <p>Tracks steps and sleep, with a week of battery.</p>
+                <div class="price">₹2299</div><label class="a2" for="c2">Add to cart</label><a href="#home">Back to
+                    shop</a>
+            </div>
+        </section>
+        <section class="view" id="p3">
+            <div class="item">
+                <div class="pic">🎒</div>
+                <h2>Laptop backpack</h2>
+                <p>Water-resistant, fits a 15-inch laptop.</p>
+                <div class="price">₹899</div><label class="a3" for="c3">Add to cart</label><a href="#home">Back to
+                    shop</a>
+            </div>
+        </section>
+        <section class="view" id="p4">
+            <div class="item">
+                <div class="pic">📘</div>
+                <h2>Coding handbook</h2>
+                <p>A beginner-friendly guide to web basics.</p>
+                <div class="price">₹499</div><label class="a4" for="c4">Add to cart</label><a href="#home">Back to
+                    shop</a>
+            </div>
+        </section>
+        <section class="view" id="cart">
+            <h2>Your cart</h2>
+            <div class="row r1"><span>🎧 Headphones, ₹1499</span><label for="c1">Remove</label></div>
+            <div class="row r2"><span>⌚ Watch, ₹2299</span><label for="c2">Remove</label></div>
+            <div class="row r3"><span>🎒 Backpack, ₹899</span><label for="c3">Remove</label></div>
+            <div class="row r4"><span>📘 Handbook, ₹499</span><label for="c4">Remove</label></div>
+            <div class="total">Total: </div><a class="btn" href="#done">Place order</a>
+            <p><a href="#home">Keep shopping</a></p>
+        </section>
+        <section class="view" id="done">
+            <h2>Order placed</h2>
+            <p>This is a demo, so nothing is charged or shipped.</p><a class="btn" href="#home">Back to shop</a>
+        </section>
+        <section id="home">
+            <div class="hero">
+                <h1>Everyday things, delivered to your door</h1>
+                <p style="color:inherit">Pick something, add it to your cart and check out.</p>
+            </div>
+            <h2>Popular this week</h2>
+            <div class="grid">
+                <a class="card" href="#p1">
+                    <div class="pic">🎧</div>Wireless headphones<div class="price">₹1499</div>
+                </a>
+                <a class="card" href="#p2">
+                    <div class="pic">⌚</div>Fitness watch<div class="price">₹2299</div>
+                </a>
+                <a class="card" href="#p3">
+                    <div class="pic">🎒</div>Laptop backpack<div class="price">₹899</div>
+                </a>
+                <a class="card" href="#p4">
+                    <div class="pic">📘</div>Coding handbook<div class="price">₹499</div>
+                </a>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
